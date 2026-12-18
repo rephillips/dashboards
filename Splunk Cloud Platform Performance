@@ -461,6 +461,18 @@
         }
     },
     "visualizations": {
+        "viz_acknowledgements_footer": {
+            "containerOptions": {
+                "visibility": {
+                    "showWhenConditions": "all-true"
+                }
+            },
+            "options": {
+                "fontSize": "default",
+                "markdown": "### Acknowledgements\n\nAnand Ladda · Joe Gedeon · Martin Mueller · Gream Park · Dawn Taylor · David Paper  \nSanford Owings · Rich Galloway · Michael Uschmann · Amir Khamis · Rob Phillips"
+            },
+            "type": "splunk.markdown"
+        },
         "viz_desc_1": {
             "containerOptions": {
                 "visibility": {
@@ -2631,7 +2643,7 @@
             "layout_indexing": {
                 "options": {
                     "display": "auto",
-                    "height": 8470,
+                    "height": 8570,
                     "width": 1440
                 },
                 "structure": [
@@ -2914,6 +2926,16 @@
                             "y": 7750
                         },
                         "type": "block"
+                    },
+                    {
+                        "item": "viz_acknowledgements_footer",
+                        "position": {
+                            "h": 80,
+                            "w": 1440,
+                            "x": 0,
+                            "y": 8480
+                        },
+                        "type": "block"
                     }
                 ],
                 "type": "absolute"
@@ -2921,7 +2943,7 @@
             "layout_scheduler": {
                 "options": {
                     "display": "auto",
-                    "height": 2800,
+                    "height": 2900,
                     "width": 1440
                 },
                 "structure": [
@@ -3074,6 +3096,16 @@
                             "y": 2370
                         },
                         "type": "block"
+                    },
+                    {
+                        "item": "viz_acknowledgements_footer",
+                        "position": {
+                            "h": 80,
+                            "w": 1440,
+                            "x": 0,
+                            "y": 2810
+                        },
+                        "type": "block"
                     }
                 ],
                 "type": "absolute"
@@ -3081,7 +3113,7 @@
             "layout_search": {
                 "options": {
                     "display": "auto",
-                    "height": 6280,
+                    "height": 6380,
                     "width": 1440
                 },
                 "structure": [
@@ -3324,6 +3356,16 @@
                             "y": 5670
                         },
                         "type": "block"
+                    },
+                    {
+                        "item": "viz_acknowledgements_footer",
+                        "position": {
+                            "h": 80,
+                            "w": 1440,
+                            "x": 0,
+                            "y": 6290
+                        },
+                        "type": "block"
                     }
                 ],
                 "type": "absolute"
@@ -3331,7 +3373,7 @@
             "layout_smartstore": {
                 "options": {
                     "display": "auto",
-                    "height": 2420,
+                    "height": 2520,
                     "width": 1440
                 },
                 "structure": [
@@ -3414,6 +3456,16 @@
                             "y": 1690
                         },
                         "type": "block"
+                    },
+                    {
+                        "item": "viz_acknowledgements_footer",
+                        "position": {
+                            "h": 80,
+                            "w": 1440,
+                            "x": 0,
+                            "y": 2430
+                        },
+                        "type": "block"
                     }
                 ],
                 "type": "absolute"
@@ -3421,7 +3473,7 @@
             "layout_wlm": {
                 "options": {
                     "display": "auto",
-                    "height": 1360,
+                    "height": 1460,
                     "width": 1440
                 },
                 "structure": [
@@ -3452,6 +3504,16 @@
                             "w": 1440,
                             "x": 0,
                             "y": 630
+                        },
+                        "type": "block"
+                    },
+                    {
+                        "item": "viz_acknowledgements_footer",
+                        "position": {
+                            "h": 80,
+                            "w": 1440,
+                            "x": 0,
+                            "y": 1370
                         },
                         "type": "block"
                     }
